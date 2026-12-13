@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Reddit → Redlib Auto-Redirect on Age/NSFW Gate
 // @namespace    https://github.com/trinlol/reddit-redlib-redirect
-// @version      1.0
+// @version      1.1
 // @description  Detects Reddit age-gate, NSFW login walls, and ID verification prompts - redirects to the same page on a Redlib instance
 // @author       trinlol
 // @match        https://www.reddit.com/*
@@ -14,8 +14,8 @@
 // @license      MIT
 // @homepageURL  https://github.com/trinlol/reddit-redlib-redirect
 // @supportURL   https://github.com/trinlol/reddit-redlib-redirect/issues
-// @downloadURL  https://raw.githubusercontent.com/trinlol/reddit-redlib-redirect/main/reddit-redlib-redirect.user.js
-// @updateURL    https://raw.githubusercontent.com/trinlol/reddit-redlib-redirect/main/reddit-redlib-redirect.user.js
+// @downloadURL  https://raw.githubusercontent.com/trinlol/reddit-redlib-redirect/master/reddit-redlib-redirect.user.js
+// @updateURL    https://raw.githubusercontent.com/trinlol/reddit-redlib-redirect/master/reddit-redlib-redirect.user.js
 // ==/UserScript==
 
 (function() {
